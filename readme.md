@@ -1,4 +1,5 @@
-## FELGEN
+## Archived, No Longer Maintained
+# FELGEN
 
 Arkafelari themed project inspired by ClanGen and LifeGen!
 
